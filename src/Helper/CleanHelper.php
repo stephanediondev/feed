@@ -87,11 +87,6 @@ final class CleanHelper
                                 }
 
                                 if ($node->tagName == 'img' && $case == 'display') {
-                                    if (str_starts_with($src, 'http://')) {
-                                        $token = urlencode(base64_encode($src));
-                                        $node->setAttribute('src', '/proxy?token='.$token);
-                                    }
-
                                     $node->removeAttribute('srcset');
                                 }
                             }

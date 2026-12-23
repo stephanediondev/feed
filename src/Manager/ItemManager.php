@@ -73,10 +73,6 @@ class ItemManager extends AbstractManager
             $src = $enclosure->getLink();
             if ($item->getContent() && $src && !strstr($item->getContent(), $src)) {
                 $enclosures[$index_enclosures] = $enclosure->getJsonApiData();
-                if (!$enclosure->isLinkSecure() && $enclosure->getTypeGroup() == 'image') {
-                    $token = urlencode(base64_encode($src));
-                    $enclosures[$index_enclosures]['attributes']['link'] = '/proxy?token='.$token;
-                }
                 $index_enclosures++;
             }
         }

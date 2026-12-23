@@ -9,7 +9,6 @@ var FETCH_EXCLUDE = [
     '/forgotpassword',
     '/passkey/options',
     '/passkey/login',
-    '/proxy',
     '/_profiler',
     '/_wdt',
 ];
